@@ -19,13 +19,13 @@ I like the work where data, AI and product thinking meet.<br>
 
 <h2 align="center">Projects</h2>
 
-#### <img src="https://raw.githubusercontent.com/melisalevli/feasto/main/public/feasto.png" height="22" align="absmiddle">  [**Feasto**](https://feasto.pages.dev)
+#### [**Feasto**](https://feasto.pages.dev)  <img src="https://raw.githubusercontent.com/melisalevli/feasto/main/public/feasto.png" height="22" align="absmiddle">
 > A recipe-planning web app that organizes recipes by ingredient availability, recommends ingredient substitutions, generates shopping lists, and helps users discover new recipes to simplify everyday meal planning.
 
-#### <img src="https://raw.githubusercontent.com/melisalevli/sounre/main/app/static/sounre-icon.svg" height="22" align="absmiddle">  [**Sounre**](https://sounre.onrender.com)
+#### [**Sounre**](https://sounre.onrender.com)  <img src="https://raw.githubusercontent.com/melisalevli/sounre/main/app/static/sounre-icon.svg" height="22" align="absmiddle">
 > A music discovery web app that analyzes a song's genre composition and recommends similar songs based on genre similarity. It allows users to listen to previews, and access streaming platforms, helping users find songs that match their musical taste.
  
-#### <img src="https://raw.githubusercontent.com/melisalevli/bunny-dive/main/public/bunny-dive-logo.png" height="22" align="absmiddle">  [**Bunny Dive**](https://bunnydive.pages.dev)
+#### [**Bunny Dive**](https://bunnydive.pages.dev) <img src="https://raw.githubusercontent.com/melisalevli/bunny-dive/main/public/bunny-dive-logo.png" height="22" align="absmiddle">
 > A web app that lets you explore Wikipedia through a branching trail of related topics, following a path of 14 topics before showing you the complete journey.
 
 #### [**Telecom Churn Prediction**](https://github.com/melisalevli/capstone_churn)
