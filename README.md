@@ -22,6 +22,9 @@ I like the work where data, AI and product thinking meet.<br>
 #### [**Feasto**](https://feasto.pages.dev)  <img src="https://raw.githubusercontent.com/melisalevli/feasto/main/public/feasto.png" height="22" align="absmiddle">
 > A recipe-planning web app that organizes recipes by ingredient availability, recommends ingredient substitutions, generates shopping lists, and helps users discover new recipes to simplify everyday meal planning.
 
+#### [**Rally**](https://rally.mesnc.workers.dev)  <img src="https://raw.githubusercontent.com/melisalevli/rally/main/public/logo.png" height="22" align="absmiddle">
+> A shared habit tracking web app that allows users to create rooms, invite friends to track daily habits together. It features mutual and admin-managed rooms, shared progress tracking, activity history, personal statistics, and social features to help users build consistent habits through accountability.
+
 #### [**Sounre**](https://sounre.onrender.com)  <img src="https://raw.githubusercontent.com/melisalevli/sounre/main/app/static/sounre-icon.svg" height="22" align="absmiddle">
 > A music discovery web app that analyzes a song's genre composition and recommends similar songs based on genre similarity. It allows users to listen to previews, and access streaming platforms, helping users find songs that match their musical taste.
  
